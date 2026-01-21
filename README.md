@@ -1,311 +1,126 @@
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🎨 ANIMATED HEADER BANNER -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Yoga%20Pratama&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Tech%20Enthusiast%20%7C%20Code%20Lover&descAlignY=55&descSize=16"/>
+
+<!-- HEADER -->
+![Header](https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12&height=300&section=header&text=Yoga%20Pratama&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%E2%80%A2%20Tech%20Enthusiast%20%E2%80%A2%20Problem%20Solver&descSize=20&descAlignY=60)
+
+<!-- TYPING -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=500&color=A960FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!+%F0%9F%91%8B;I+build+things+for+the+web+%F0%9F%8C%90;Always+learning+new+technologies+%F0%9F%9A%80;Let's+collaborate!+%E2%9C%A8)](https://git.io/typing-svg)
+
+<!-- SOCIAL BADGES -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Yogaaaaprtm_)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/Yogaaaaprtm_)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Yogaaaaprtm_)
+[![Dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/Yogaaaaprtm_)
+
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 👋 ANIMATED GREETING -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35px"/>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=600&height=100&lines=Hello%2C+World!+I'm+Yoga+Pratama+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!+%F0%9F%9A%80;Let's+Build+Something+Amazing!+%E2%9C%A8" alt="Typing SVG"/>
-  </a>
-</h1>
+---
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 📊 PROFILE BADGES -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<p align="center">
-  <a href="https://github.com/yogaprtama234">
-    <img src="https://komarev.com/ghpvc/?username=yogaprtama234&style=for-the-badge&color=667eea&label=PROFILE+VIEWS" alt="Profile Views"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/yogaprtama234?tab=followers">
-    <img src="https://img.shields.io/github/followers/yogaprtama234?style=for-the-badge&logo=github&color=764ba2&labelColor=1a1b27" alt="Followers"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/yogaprtama234?tab=repositories&sort=stargazers">
-    <img src="https://img.shields.io/github/stars/yogaprtama234?style=for-the-badge&logo=github&color=667eea&labelColor=1a1b27" alt="Stars"/>
-  </a>
-</p>
+## 👨‍💻 About Me
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🌊 ANIMATED DIVIDER -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+```javascript
+const yoga = {
+    pronouns: "He" | "Him",
+    location: "Indonesia 🇮🇩",
+    currentFocus: "Spring Boot & Web Development",
+    learning: ["DevOps", "Cloud Architecture", "Competitive Programming"],
+    askMeAbout: ["Java", "Kotlin", "Python", "Web Dev", "Android"],
+    funFact: "The best part of the journey is: it ends 🎯"
+};
+```
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🙋‍♂️ ABOUT ME SECTION -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<h2>
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="30px"/>
-  About Me
-</h2>
+<img align="right" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
 
-<img align="right" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Coding GIF"/>
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" width="20px"/> &nbsp; Currently working on <b>Spring Boot & Web Development</b>
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Seedling.png" width="20px"/> &nbsp; Learning <b>DevOps & Competitive Programming</b>
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" width="20px"/> &nbsp; Looking to collaborate on <b>Android, Data Science & Web Dev</b>
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Speech%20Balloon.png" width="20px"/> &nbsp; Ask me about <b>Java, Kotlin, Python, Spring Boot</b>
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Lightning.png" width="20px"/> &nbsp; Fun fact: <b><i>Best Part Of The Journey Is: It Ends 🎯</i></b>
-</p>
+- 🔭 Working on **Spring Boot & Web Applications**
+- 🌱 Learning **DevOps, Kubernetes & Cloud**
+- 👯 Open to collaborate on **Open Source Projects**
+- 💬 Ask me about **Java, Web Dev, Android**
+- ⚡ Fun fact: **I debug with `console.log`**
 
 <br clear="both"/>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🌊 ANIMATED DIVIDER -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+---
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🏆 GITHUB TROPHIES -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="30px"/>
-  GitHub Trophies
-</h2>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=yogaprtama234&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies"/>
-  </a>
-</p>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🌊 ANIMATED DIVIDER -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 📊 GITHUB STATS SECTION -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30px"/>
-  GitHub Statistics
-</h2>
-
-<p align="center">
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=yogaprtama234&theme=tokyonight&hide_border=true&border_radius=15&background=1a1b27&stroke=667eea&ring=764ba2&fire=667eea&currStreakLabel=ffffff" alt="Streak Stats"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yogaprtama234&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15&bg_color=1a1b27&title_color=667eea&icon_color=764ba2&text_color=a9b1d6&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogaprtama234&layout=compact&theme=tokyonight&hide_border=true&border_radius=15&bg_color=1a1b27&title_color=667eea&text_color=a9b1d6&langs_count=8" alt="Top Languages"/>
-  </a>
-</p>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🌊 ANIMATED DIVIDER -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🛠️ TECH STACK -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30px"/>
-  Tech Stack
-</h2>
+## 🛠️ Tech Stack
 
 <div align="center">
 
-### 💻 Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=java,kotlin,python,javascript,typescript,html,css,c,cpp&theme=dark" alt="Languages"/>
-</p>
+### Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-### 🚀 Frameworks & Libraries
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,react,nextjs,nodejs,express,tailwind,bootstrap&theme=dark" alt="Frameworks"/>
-</p>
+### Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### 🗄️ Databases & Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,redis,firebase,aws,gcp,docker&theme=dark" alt="Databases"/>
-</p>
+### Backend & Database
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### 🛠️ Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio,figma,postman,linux&theme=dark" alt="Tools"/>
-</p>
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🌊 ANIMATED DIVIDER -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+---
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 📈 ACTIVITY GRAPH -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="30px"/>
-  Contribution Graph
-</h2>
+## 📊 GitHub Stats
 
-<p align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=yogaprtama234&bg_color=1a1b27&color=667eea&line=764ba2&point=ffffff&area=true&hide_border=true&custom_title=Yoga's%20Contribution%20Graph" alt="Activity Graph"/>
-  </a>
-</p>
-
-<!-- 3D Contribution Calendar -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/yogaprtama234/yogaprtama234/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
-</p>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🌊 ANIMATED DIVIDER -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🤝 CONNECT WITH ME -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="30px"/>
-  Connect With Me
-</h2>
-
-<p align="center">
-  <i>Let's connect and build something amazing together!</i>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/Yogaaaaprtm_">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/Yogaaaaprtm_">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  &nbsp;
-  <a href="https://twitter.com/Yogaaaaprtm_">
-    <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
-  </a>
-  &nbsp;
-  <a href="https://www.facebook.com/Yogaaaaprtm_">
-    <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-  </a>
-  &nbsp;
-  <a href="https://dev.to/Yogaaaaprtm_">
-    <img src="https://img.shields.io/badge/dev.to-%230A0A0A.svg?style=for-the-badge&logo=dev.to&logoColor=white" alt="Dev.to"/>
-  </a>
-</p>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🏅 COMPETITIVE PROGRAMMING -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<h3 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/1st%20Place%20Medal.png" width="25px"/>
-  Competitive Programming Profiles
-</h3>
-
-<p align="center">
-  <a href="https://leetcode.com/Yogaaaaprtm_">
-    <img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  &nbsp;
-  <a href="https://www.hackerrank.com/Yogaaaaprtm_">
-    <img src="https://img.shields.io/badge/HackerRank-%232EC866.svg?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
-  </a>
-  &nbsp;
-  <a href="https://www.codeforces.com/profile/Yogaaaaprtm_">
-    <img src="https://img.shields.io/badge/Codeforces-%231F8ACB.svg?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
-  </a>
-  &nbsp;
-  <a href="https://www.codechef.com/users/Yogaaaaprtm_">
-    <img src="https://img.shields.io/badge/CodeChef-%235B4638.svg?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
-  </a>
-</p>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🌊 ANIMATED DIVIDER -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 💭 RANDOM DEV QUOTE -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Thought%20Balloon.png" width="30px"/>
-  Random Dev Quote
-</h2>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
-</p>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- ☕ SUPPORT -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Hot%20Beverage.png" width="30px"/>
-  Support My Work
-</h2>
-
-<p align="center">
-  <a href="https://github.com/sponsors/yogaprtama234">
-    <img src="https://img.shields.io/badge/Sponsor%20Me-%E2%9D%A4-ff69b4?style=for-the-badge&logo=github-sponsors" alt="Sponsor"/>
-  </a>
-  &nbsp;
-  <a href="https://www.buymeacoffee.com/yogaprtama">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-%23FFDD00.svg?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"/>
-  </a>
-</p>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- ⭐ STAR REMINDER -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
 <div align="center">
-  <h3>
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Glowing%20Star.png" width="25px"/>
-    Show some love by starring some of the repositories!
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Glowing%20Star.png" width="25px"/>
-  </h3>
+
+<a href="https://github.com/yogaprtama234">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yogaprtama234&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A960FF&icon_color=A960FF&text_color=FFFFFF&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogaprtama234&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A960FF&text_color=FFFFFF&langs_count=6"/>
+</a>
+
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 👀 VISITORS ANIMATION -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer&animation=twinkling"/>
-</p>
+---
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🎵 SPOTIFY NOW PLAYING (optional - requires setup) -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!--
-<h2 align="center">🎵 Now Playing on Spotify</h2>
-<p align="center">
-  <a href="https://open.spotify.com/user/YOUR_SPOTIFY_ID">
-    <img src="https://spotify-github-profile.vercel.app/api/view?uid=YOUR_SPOTIFY_ID&cover_image=true&theme=novatorem&bar_color=667eea&bar_color_cover=false" alt="Spotify"/>
-  </a>
-</p>
--->
+## 🏆 Competitive Programming
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 💖 Made with Love -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Writing%20Hand.png" width="20px"/>
-  <i>Made with</i>
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Sparkling%20Heart.png" width="20px"/>
-  <i>by Yoga Pratama</i>
-</p>
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Yogaaaaprtm_)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/Yogaaaaprtm_)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://www.codeforces.com/profile/Yogaaaaprtm_)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/Yogaaaaprtm_)
+
+</div>
+
+---
+
+## 💭 Dev Quote
+
+<div align="center">
+
+> *"First, solve the problem. Then, write the code."* — John Johnson
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ Show some love by starring repositories!
+
+![Profile Views](https://komarev.com/ghpvc/?username=yogaprtama234&style=for-the-badge&color=A960FF)
+
+**Made with ❤️ by Yoga Pratama**
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer)
+
+</div>
